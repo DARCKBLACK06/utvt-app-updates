@@ -1,0 +1,9 @@
+{
+  "latest_version": "1.0.0",
+  "download_url": "https://github.com/DARCKBLACK06/utvt-app-updates/releases/download/v1.0.0/app-bundle.zip",
+  "size_bytes": 1024,
+  "checksum": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "mandatory": true,
+  "release_notes": "Versión inicial - Sistema de updates funcionando",
+  "min_apk_version": "1.0"
+}

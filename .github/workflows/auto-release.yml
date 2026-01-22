@@ -1,0 +1,20 @@
+name: Create App Bundle Release
+on:
+  push:
+    tags:
+      - 'v*'
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v3
+    - name: Create ZIP bundle
+      run: |
+        mkdir -p app-bundle
+        echo "// App bundle v${{ github.ref_name }}" > app-bundle/app.js
+        echo "console.log('UTVT App v${{ github.ref_name }}');" >> app-bundle/app.js
+        zip -r app-bundle.zip app-bundle/
+    - name: Create Release
+      uses: softprops/action-gh-release@v1
+      with:
+        files: app-bundle.zip
